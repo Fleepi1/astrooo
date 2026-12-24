@@ -3,36 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Astro Jewerly</title>
-    <link rel="stylesheet" href="css/stl.css">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/stl.css">
+    <title>Astro Jewelry</title>
 </head>
 <body>
   <header class="header">
 <div class="logo">
-    Astro Jewerly. Premium Quality
-
-</div>
+    <img src="img/astro-jewelry-logo.png" alt="Astro Jewelry" height="45">Astro Jewelry. Premium Quality
+  </div>
 
 <nav class="nav">
-<a href="index.html" class="button"><button class="glow-on-hover" type="button">Главная</button></a>
-<a href="catalogue.html" class="button"><button class="glow-on-hover" type="button">Каталог</button></a>
-<a href="cart.html" class="button"><button class="glow-on-hover" type="button">Корзина</button></a>
-<a href="login.html" class="button"><button class="glow-on-hover" type="button">Вход</button></a>
-<a href="admin.html" class="glow-on-hover"> adm </a>
-</nav>
+      <a href="index.html" class="button"><button class="glow-on-hover" type="button">Главная</button></a>
+      <a href="catalogue.html" class="button"><button class="glow-on-hover" type="button">Каталог</button></a>
+      <a href="cart.html" class="button"><button class="glow-on-hover" type="button">Корзина</button></a>
+      <a href="profile.html" class="button"><button class="glow-on-hover" type="button">Профиль</button></a>
+      <!-- <a href="admin.html" class="button"><button class="glow-on-hover" type="button"> adm </button></a> -->
+    </nav>
   </header>
   <main class="main">
 <h1>Корзина</h1>
+<div class="table-responsive bg-white p-3 rounded text-dark">
+      <table class="table table-bordered align-middle mb-0">
+        <thead class="table-light">
+          <tr>
+            <th>Фото</th>
+            <th>Наименование</th>
+            <th>Цена</th>
+            <th>Количество</th>
+            <th>Сумма</th>
+            <th>Действие</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><img src="img/1.jpg" width="60" alt="Кольцо Сириус"></td>
+            <td>Кольцо «Сириус»</td>
+            <td>14 500 ₽</td>
+            <td><input type="number" class="form-control" value="1" min="1" style="width: 80px;"></td>
+            <td>14 500 ₽</td>
+            <td><button type="button" class="btn btn-outline-danger btn-sm">Удалить</button></td>
+          </tr>
+          <tr>
+            <td><img src="img/3.jpg" width="60" alt="Кольцо Орион"></td>
+            <td>Кольцо «Орион»</td>
+            <td>6 200 ₽</td>
+            <td><input type="number" class="form-control" value="1" min="1" style="width: 80px;"></td>
+            <td>6 200 ₽</td>
+            <td><button type="button" class="btn btn-outline-danger btn-sm">Удалить</button></td>
+          </tr>
+        </tbody>
+      </table>
 
-<div class=page>
+      <div class="d-flex justify-content-between align-items-center mt-3">
+        <h4 class="mb-0">Итого: 20 700 ₽</h4>
+        <a href="zkz_ready.html"><button type="button" class="btn btn-dark btn-lg">Оформить заказ</button></a>
+      </div>
+    </div>
+
+<!-- <div class=page>
 
   <h3>Ваша корзина пуста<br> Добавьте что-то из каталога</h3>
- 
+</div> -->
   </main>
 <footer class="header">
     <div class="logo">
-      &copy; Astra.Jew 2026 All Rights Reserved
+      &copy; Astro.Jew 2026 All Rights Reserved
     </div>   
 </footer>
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/stl.css">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/stl.css">
+    <title>Astro Jewelry</title>
 </head>
 <body>
   <header class="header">
 <div class="logo">
-    Astro Jewerly. Premium Quality
-
-</div>
-
+    <img src="img/astro-jewelry-logo.png" alt="Astro Jewelry" height="45">Astro Jewelry. Premium Quality
+  </div>
 <nav class="nav">
 <a href="index.html" class="button"><button class="glow-on-hover" type="button">Главная</button></a>
 <a href="catalogue.html" class="button"><button class="glow-on-hover" type="button">Каталог</button></a>
 <a href="cart.html" class="button"><button class="glow-on-hover" type="button">Корзина</button></a>
 <a href="login.html" class="button"><button class="glow-on-hover" type="button">Вход</button></a>
-<a href="admin.html" class="glow-on-hover"> adm </a>
+<!-- <a href="admin.html" class="glow-on-hover"> adm </a> -->
 </nav>
   </header>
   <main class="main">
@@ -30,12 +30,65 @@
     <li><img src="img/4.jpg" alt="slide4"></li>
   </ul>
 </div>
+<section class="cards-grid">
+  <div class="product-card">
+    <div class="product-card-header">
+      <h3>Кольцо «Сириус»</h3>
+      <div class="product-card-actions">
+        <a class="btn-card" href="cart.html">В корзину</a>
+        <a class="btn-card" href="index.html">Подробнее</a>
+      </div>
+    </div>
+    <img class="product-img" src="img/1.jpg" alt="Кольцо Сириус">
+    <p class="product-note"><strong>Состав:</strong> Красное золото 585 пробы, фианит</p>
+    <h4 class="product-price">Цена: 14 500 ₽</h4>
+  </div>
 
+  <div class="product-card">
+    <div class="product-card-header">
+      <h3>Кольцо «Вега»</h3>
+      <div class="product-card-actions">
+        <a class="btn-card" href="cart.html">В корзину</a>
+        <a class="btn-card" href="index.html">Подробнее</a>
+      </div>
+    </div>
+    <img class="product-img" src="img/2.jpg" alt="Кольцо Вега">
+    <p class="product-note"><strong>Состав:</strong> Белое золото 585 пробы, классическая огранка</p>
+    <h4 class="product-price">Цена: 28 900 ₽</h4>
+  </div>
+
+  <div class="product-card">
+    <div class="product-card-header">
+      <h3>Кольцо «Орион»</h3>
+      <div class="product-card-actions">
+        <a class="btn-card" href="cart.html">В корзину</a>
+        <a class="btn-card" href="index.html">Подробнее</a>
+      </div>
+    </div>
+    <img class="product-img" src="img/3.jpg" alt="Кольцо Орион">
+    <p class="product-note"><strong>Состав:</strong> Серебро 925 пробы с родиевым покрытием</p>
+    <h4 class="product-price">Цена: 6 200 ₽</h4>
+  </div>
+
+  <div class="product-card">
+    <div class="product-card-header">
+      <h3>Кольцо «Альтаир»</h3>
+      <div class="product-card-actions">
+        <a class="btn-card" href="cart.html">В корзину</a>
+        <a class="btn-card" href="index.html">Подробнее</a>
+      </div>
+    </div>
+    <img class="product-img" src="img/4.jpg" alt="Кольцо Альтаир">
+    <p class="product-note"><strong>Состав:</strong> Золото 585 пробы с центральным сапфиром</p>
+    <h4 class="product-price">Цена: 34 000 ₽</h4>
+  </div>
+</section>
   </main>
 <footer class="header">
     <div class="logo">
-      &copy; Astra.Jew 2026 All Rights Reserved
+      &copy; Astro.Jew 2026 All Rights Reserved
     </div>   
 </footer>
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
